@@ -71,7 +71,7 @@ Due to the ESP32's non-linear ADC, we use the ADS1115 for precision reading:
 🔌 ADS1115 Wiring Diagram
 Below is the connection schematic for the analog sensors via the ADS1115 ADC:
 
-![ADS1115 Connection Schematic](images/ads1115_wiring.png "ADS1115 Wiring")
+![ADS1115 Connection Schematic](WhatsApp Image 2026-01-07 at 19.22.36.jpeg "ADS1115 Wiring")
 
 *Note: Ensure common ground between the external sensor power supply and the ESP32.*
 
