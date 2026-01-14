@@ -68,10 +68,10 @@ Due to the ESP32's non-linear ADC, we use the ADS1115 for precision reading:
 * **A0:** Wind Sensor (Anemometer)
 * **A1:** Solar Radiation (Pyranometer)
 * **A2:** Rain Sensor
-🔌 ADS1115 Wiring Diagram
+* 🔌 ADS1115 Wiring Diagram
 Below is the connection schematic for the analog sensors via the ADS1115 ADC:
 
-![ADS1115 Connection Schematic](WhatsApp Image 2026-01-07 at 19.22.36.jpeg "ADS1115 Wiring")
+![ADS1115 Connection Schematic](WhatsApp Image 2026-01-07 at 19.22.36.jpeg)
 
 *Note: Ensure common ground between the external sensor power supply and the ESP32.*
 
